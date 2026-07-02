@@ -1,0 +1,16 @@
+{
+    "name": "simtools",
+    "tags": [
+        "gamedev",
+        "tools",
+        "util"
+    ],
+    "license": "MIT",
+    "description": "Dependencies used across Simulacrum games.",
+    "version": "1.0.0",
+    "classPath": "src/",
+    "releasenote": "Release 1.0.0",
+    "contributors": [
+        "krummja"
+    ]
+}
